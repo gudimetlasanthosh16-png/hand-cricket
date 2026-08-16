@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "CricHands",
+    "slug": "crichands",
+    "version": "2.2.8",
+    "orientation": "portrait",
+    "icon": "./src/logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./src/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.crickhands.game"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/logo.png",
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.crickhands.game",
+      "versionCode": 4
+    }
+  }
+}
